@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato - João Eduardo</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/projetos">Projetos</a></li>
+                <li><a href="/disciplinas">Disciplinas</a></li>
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/sobre">Sobre</a></li>
+                <li><a href="/contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contato-content">
+        <h1>Contato</h1>
+        <ul class="contato-list">
+            <li>
+                <a href="mailto:<%= email %>" target="_blank">
+                    <img src="/img/email-svgrepo-com.svg" alt="Email" class="contato-icon">
+                    <span><%= email %></span>
+                </a>
+            </li>
+            <li>
+                <a href="tel:<%= telefone %>">
+                    <img src="/img/phone-call-svgrepo-com.svg" alt="Telefone" class="contato-icon">
+                    <span><%= telefone %></span>
+                </a>
+            </li>
+            <li>
+                <a href="https://github.com/joao-ed252" target="_blank">
+                    <img src="/img/github-original.svg" alt="GitHub" class="contato-icon">
+                    <span>GitHub</span>
+                </a>
+            </li>
+            <li>
+                <a href="https://www.linkedin.com/in/joão-eduardo-o-9110332a2" target="_blank">
+                    <img src="/img/linkedin-svgrepo-com.svg" alt="LinkedIn" class="contato-icon">
+                    <span>LinkedIn</span>
+                </a>
+            </li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 João Eduardo. Todos os direitos reservados.</p>
+    </footer>
+</body>
+</html>

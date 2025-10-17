@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio - João Eduardo</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="<%= bodyClass || '' %>">
+    <header>
+        <nav>
+            <ul>
+                <li><a href="/">Home</a></li>
+                <li><a href="/projetos">Projetos</a></li>
+                <li><a href="/disciplinas">Disciplinas</a></li>
+                <li><a href="/dashboard">Dashboard</a></li>
+                <li><a href="/sobre">Sobre</a></li>
+                <li><a href="/contato">Contato</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <h1>Dashboard</h1>
+        <p>Número total de disciplinas: <%= totalDisciplinas %></p>
+        <p>Número de projetos concluídos: <%= projetosConcluidos %></p>
+    <h2>Tecnologias mais usadas:</h2>
+    <ul class="tech-list">
+        <% tecnologias.forEach(tech => { %>
+            <li class="tech-item">
+                <img src="<%= tech.imagem %>" alt="<%= tech.nome %>" class="tech-icon">
+                <span><%= tech.nome %></span>
+            </li>
+        <% }); %>
+    </ul>
+
+</body>
+    <footer>
+        <p>&copy; 2025 João Eduardo. Todos os direitos reservados.</p>
+    </footer>
+</html>
